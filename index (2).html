@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BT Mirror — شاشة التليفون على اللابتوب بالبلوتوث</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0b0d10;color:#e6e8eb;font-family:system-ui,'Segoe UI',Tahoma,sans-serif;line-height:1.7}
+.wrap{max-width:760px;margin:0 auto;padding:48px 22px 80px}
+h1{font-size:30px;margin:0 0 6px}
+.sub{color:#8b949e;margin:0 0 28px;font-size:15px}
+.card{background:#15181d;border:1px solid #23272e;border-radius:14px;padding:22px;margin:0 0 18px}
+a.dl{display:inline-block;background:#1f6feb;color:#fff;text-decoration:none;padding:14px 26px;border-radius:10px;font-size:17px;font-weight:600}
+a.dl:hover{background:#2f7dfa}
+.meta{color:#8b949e;font-size:13px;margin-top:10px}
+h2{font-size:18px;margin:26px 0 8px}
+ol,ul{padding-inline-start:22px;margin:8px 0}
+li{margin:6px 0}
+code{background:#1b1f26;padding:2px 6px;border-radius:5px;font-size:13px;direction:ltr;display:inline-block}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
+th,td{text-align:start;padding:7px 8px;border-bottom:1px solid #23272e}
+th{color:#8b949e;font-weight:500}
+.note{color:#8b949e;font-size:13px}
+.badge{display:inline-block;background:#132a1a;color:#4ade80;border:1px solid #1d3b26;border-radius:20px;padding:3px 12px;font-size:12px;margin-inline-start:8px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0}
+.url{background:#0f1318;border:1px solid #2a3038;border-radius:8px;padding:10px 12px;direction:ltr;font-size:15px;font-family:ui-monospace,Consolas,monospace;flex:1;min-width:240px}
+.copy{background:#22272f;color:#e6e8eb;border:1px solid #333a44;border-radius:8px;padding:9px 14px;font-size:13px;font-family:inherit;cursor:pointer;white-space:nowrap}
+.copy:hover{background:#2b323c}
+.copy.done{background:#1d3b26;border-color:#2c5a39;color:#7ee2a0}
+</style></head><body><div class="wrap">
+<h1>BT Mirror</h1>
+<p class="sub">شاشة التليفون على اللابتوب بالبلوتوث، والتحكم فيها بالماوس والكيبورد — من غير سلك ومن غير أي تثبيت على ويندوز.<span class="badge">صفر إنترنت</span></p>
+
+<div class="card">
+  <a class="dl" href="download/btmirror.apk">تحميل التطبيق (41 كيلوبايت)</a>
+  <div class="row">
+    <span class="url">https://3bker7.github.io/BT-Mirror/download/btmirror.apk</span>
+    <button class="copy" data-copy="https://3bker7.github.io/BT-Mirror/download/btmirror.apk">كوبي</button>
+  </div>
+  <div class="meta">أندرويد ٨ وأحدث · الإصدار 0.3 · <a href="btmirror-src.tar.gz" style="color:#58a6ff">الكود المصدري</a></div>
+</div>
+
+<h2>العنوان اللي تفتحه على اللابتوب</h2>
+<div class="row">
+  <span class="url">http://192.168.44.1:8080/</span>
+  <button class="copy" data-copy="http://192.168.44.1:8080/">كوبي</button>
+</div>
+<p class="note">ده عنوان شبكة البلوتوث. لو التطبيق عرض عنوان مختلف على شاشة التليفون، استخدم اللي عنده.</p>
+
+<h2>إزاي بيشتغل</h2>
+<p>التليفون هو السيرفر. بيشغّل شبكة بلوتوث (PAN) ويستضيف الصفحة على العنوان اللي فوق. اللابتوب بيدخل شبكة البلوتوث من إعدادات ويندوز ويفتح العنوان في أي متصفح — مفيش أي برنامج بيتثبت على اللابتوب.</p>
+<p>الصفحة بتعرض الشاشة كلقطات WebP متجددة ٨ مرات في الثانية، وبتاخد دوسات الماوس وسحبها وعجلتها وحروف الكيبورد وتبعتها للتليفون، والتليفون بيحقنها بخدمة إمكانية الوصول. التليفون مش بيصوّر ولا بيشفّر غير لما حد يكون فاتح الصفحة.</p>
+
+<h2>اللي في النسخة دي</h2>
+<ul>
+<li><b>٣ إعدادات جاهزة:</b> توفير / متوازن / أوضح — بتظبط العرض والجودة والسرعة مع بعض.</li>
+<li><b>أوضاع عرض:</b> ملء الشاشة، مقاس حقيقي (١ بكسل = ١ بكسل)، تكبير ١٥٠٪ و٢٠٠٪ مع تمرير. Ctrl+عجلة بيغيّر الوضع.</li>
+<li><b>الدوسة بتوصل مكانها بالظبط</b> في كل الأوضاع، لأن التحويل على مستطيل الصورة نفسه مش على النافذة.</li>
+<li><b>كيبورد كامل:</b> حروف عربي وإنجليزي، Enter، Backspace، Delete، الأسهم يمين/شمال، Home/End، Ctrl+A، ولصق Ctrl+V من اللابتوب للتليفون. الكتابة بتحترم مكان المؤشر جوه الحقل. <span style="color:#f0a35e">سهم فوق/تحت و Ctrl+C/X محتاجين روت — مش شغالين.</span></li>
+<li><b>بيتبع دوران الشاشة</b> لوحده، وبيعيد الاتصال لو الشبكة قطعت.</li>
+<li><b>إيقاف مؤقت، ملء الشاشة (F)، وصورة PNG (S).</b></li>
+<li><b>جودة تلقائية:</b> لما الشبكة تزحم الجودة تنزل بسرعة وترجع تتحسن بهدوء.</li>
+</ul>
+
+<h2>الخطوات (مرة واحدة)</h2>
+<ol>
+<li>ثبّت التطبيق، افتحه، ودوس «١ · شغّل الشاشة» ووافق على تصوير الشاشة.</li>
+<li>دوس «٢ · مشاركة البلوتوث» وفعّل «مشاركة البلوتوث» في الإعدادات (مش نقطة الاتصال المحمولة) — أندرويد مش بيسمح للتطبيقات تعمّلها لوحدها.</li>
+<li>دوس «٣ · إذن التحكم» وفعّل الخدمة.</li>
+<li>على ويندوز: الإعدادات → البلوتوث والأجهزة → الأجهزة → اسم التليفون → Personal Area Network → Join → Access Point → Connect.</li>
+<li>افتح العنوان اللي فوق في المتصفح (استخدم زرار «كوبي» بدل ما تكتبه).</li>
+<li>لو حصلت مشكلة في «مشاركة البلوتوث»: التطبيق نفسه مش بيقدر يشغّلها — أندرويد بيدي المفتاح لتطبيقات النظام بس. التطبيق بيقولك كده بجملة واضحة ويفتحلك صفحة مشاركة الاتصال، تفعّل «مشاركة البلوتوث» مرة واحدة وخلاص.</li>
+</ol>
+
+<h2>المقاسات الحقيقية</h2>
+<table>
+<tr><th>الدقة</th><th>الصيغة</th><th>حجم اللقطة</th><th>المطلوب عند ٥ لقطات/ث</th></tr>
+<tr><td>٣٦٠×٨٠٠</td><td>WebP</td><td>١٢ كيلوبايت</td><td>٠.٥ ميجابت/ث</td></tr>
+<tr><td>٤٨٠×١٠٦٦</td><td>WebP</td><td>١٦ كيلوبايت</td><td>٠.٦٥ ميجابت/ث (الافتراضي)</td></tr>
+<tr><td>٤٨٠×١٠٦٦</td><td>JPEG</td><td>٢٥ كيلوبايت</td><td>١.٠ ميجابت/ث</td></tr>
+<tr><td>٧٢٠×١٦٠٠</td><td>JPEG</td><td>٤٥ كيلوبايت</td><td>١.٨ ميجابت/ث (كتير على البلوتوث)</td></tr>
+</table>
+<p class="note">سعة البلوتوث الكلاسيكي عمليًا ١.٠–١.٤٥ ميجابت/ث، فنستخدم WebP عند ٤٨٠ عرض. على واي فاي هوت سبوت يمكن رفع الدقة لـ٧٢٠ و١٠ لقطة/ث من قايمة «أوضح».</p>
+
+<h2>مميزات وحدود</h2>
+<ul>
+<li>شغال على البلوتوث PAN أو هوت سبوت الواي فاي — نفس الصفحة ونفس السيرفر.</li>
+<li>صفر إنترنت: كل حاجة (الصفحة والصور والأوامر) من التليفون نفسه، ومفيش أي مكتبة خارجية.</li>
+<li>إذن تصوير الشاشة لازم يتأكد مرة في كل جلسة (شرط أندرويد ١٤)، وبيفضل شغال طول ما الخدمة شغالة.</li>
+<li>الصورة ٥–٨ لقطات في الثانية — مش فيديو سلس، لكنها كافية للقراءة والتحكم.</li>
+<li><b>اللي محتاج روت (مش شغال في النسخة دي):</b> سهم فوق/تحت، و Ctrl+C / Ctrl+X من ناحية التليفون. أندرويد مش بيسمح لأي تطبيق عادي يبعتهم. اللي شغال بدالهم: سهم يمين/شمال لتحريك المؤشر، Home/End، Ctrl+A، واللصق Ctrl+V من اللابتوب للتليفون.</li>
+</ul>
+
+<p class="note" style="margin-top:36px">مبني بـJava من غير أي مكتبات خارجية. السيرفر مكتوب بلغة جافا عادية (من غير اعتماد على أندرويد) عشان يتجرّب على الكمبيوتر، والاختبارات والقياسات كلها في الـREADME جوه الكود المصدري. فيه أجزاء مستفادة من scrcpy وUltraCast (Apache-2.0) — التفاصيل في NOTICE.</p>
+</div>
+<script>
+document.querySelectorAll('button.copy').forEach(function(b){
+  b.addEventListener('click', function(){
+    var text = b.getAttribute('data-copy');
+    var done = function(){
+      var old = b.textContent;
+      b.textContent = 'اتنسخ ✓';
+      b.classList.add('done');
+      setTimeout(function(){ b.textContent = old; b.classList.remove('done'); }, 2000);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function(){ legacy(text, done); });
+    } else {
+      legacy(text, done);
+    }
+  });
+});
+function legacy(text, done){
+  var t = document.createElement('textarea');
+  t.value = text; t.style.position='fixed'; t.style.opacity='0';
+  document.body.appendChild(t); t.select();
+  try { document.execCommand('copy'); done(); } catch(e) {}
+  document.body.removeChild(t);
+}
+</script>
+</body></html>
