@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BT Mirror — شاشة التليفون على اللابتوب بالبلوتوث</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0b0d10;color:#e6e8eb;font-family:system-ui,'Segoe UI',Tahoma,sans-serif;line-height:1.7}
+.wrap{max-width:760px;margin:0 auto;padding:48px 22px 80px}
+h1{font-size:30px;margin:0 0 6px}
+.sub{color:#8b949e;margin:0 0 28px;font-size:15px}
+.card{background:#15181d;border:1px solid #23272e;border-radius:14px;padding:22px;margin:0 0 18px}
+a.dl{display:inline-block;background:#1f6feb;color:#fff;text-decoration:none;padding:14px 26px;border-radius:10px;font-size:17px;font-weight:600}
+a.dl:hover{background:#2f7dfa}
+.meta{color:#8b949e;font-size:13px;margin-top:10px}
+h2{font-size:18px;margin:26px 0 8px}
+ol,ul{padding-inline-start:22px;margin:8px 0}
+li{margin:6px 0}
+code{background:#1b1f26;padding:2px 6px;border-radius:5px;font-size:13px;direction:ltr;display:inline-block}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
+th,td{text-align:start;padding:7px 8px;border-bottom:1px solid #23272e}
+th{color:#8b949e;font-weight:500}
+.note{color:#8b949e;font-size:13px}
+.badge{display:inline-block;background:#132a1a;color:#4ade80;border:1px solid #1d3b26;border-radius:20px;padding:3px 12px;font-size:12px;margin-inline-start:8px}
+</style></head><body><div class="wrap">
+<h1>BT Mirror</h1>
+<p class="sub">شاشة التليفون على اللابتوب بالبلوتوث، والتحكم فيها بالماوس والكيبورد — من غير سلك ومن غير أي تثبيت على ويندوز.<span class="badge">صفر إنترنت</span></p>
+
+<div class="card">
+  <a class="dl" href="btmirror.apk">تحميل التطبيق (37 كيلوبايت)</a>
+  <div class="meta">أندرويد ٨ وأحدث · الإصدار 0.2 · <a href="btmirror-src.tar.gz" style="color:#58a6ff">الكود المصدري</a></div>
+</div>
+
+<h2>إزاي بيشتغل</h2>
+<p>التليفون هو السيرفر. بيشغّل شبكة بلوتوث (PAN) ويستضيف صفحة على <code>http://192.168.44.1:8080/</code>. اللابتوب بيدخل شبكة البلوتوث من إعدادات ويندوز ويفتح العنوان في أي متصفح — مفيش أي برنامج بيتثبت على اللابتوب.</p>
+<p>الصفحة بتعرض الشاشة كلقطة WebP متجددة ٥ مرات في الثانية، وبتاخد دوسات الماوس وسحبها وعجلتها وحروف الكيبورد وتبعتها للتليفون، والتليفون بيحقنها بخدمة إمكانية الوصول.</p>
+
+<h2>الخطوات (مرة واحدة)</h2>
+<ol>
+<li>ثبّت التطبيق، افتحه، ودوس «١ · شغّل الشاشة» ووافق على تصوير الشاشة.</li>
+<li>دوس «٢ · مشاركة البلوتوث» وفعّل خيار البلوتوث في الإعدادات (أندرويد مش بيسمح للتطبيقات تعمّلها لوحدها).</li>
+<li>دوس «٣ · إذن التحكم» وفعّل الخدمة.</li>
+<li>على ويندوز: الإعدادات → البلوتوث والأجهزة → الأجهزة → اسم التليفون → Personal Area Network → Join → Access Point → Connect.</li>
+<li>افتح العنوان اللي ظاهر على شاشة التليفون في المتصفح.</li>
+</ol>
+
+<h2>المقاسات الحقيقية</h2>
+<table>
+<tr><th>الدقة</th><th>الصيغة</th><th>حجم اللقطة</th><th>المطلوب عند ٥ لقطات/ث</th></tr>
+<tr><td>٣٦٠×٨٠٠</td><td>WebP</td><td>١٢ كيلوبايت</td><td>٠.٥ ميجابت/ث</td></tr>
+<tr><td>٤٨٠×١٠٦٦</td><td>WebP</td><td>١٦ كيلوبايت</td><td>٠.٦٥ ميجابت/ث (الافتراضي)</td></tr>
+<tr><td>٤٨٠×١٠٦٦</td><td>JPEG</td><td>٢٥ كيلوبايت</td><td>١.٠ ميجابت/ث</td></tr>
+<tr><td>٧٢٠×١٦٠٠</td><td>JPEG</td><td>٤٥ كيلوبايت</td><td>١.٨ ميجابت/ث (كتير على البلوتوث)</td></tr>
+</table>
+<p class="note">سعة البلوتوث الكلاسيكي عمليًا ١.٠–١.٤٥ ميجابت/ث، فنستخدم WebP عند ٤٨٠ عرض. على واي فاي هوت سبوت يمكن رفع الدقة لـ٧٢٠ و١٢ لقطة/ث من القوايم اللي في الصفحة.</p>
+
+<h2>مميزات وحدود</h2>
+<ul>
+<li>شغال على البلوتوث PAN أو هوت سبوت الواي فاي — نفس الصفحة ونفس السيرفر.</li>
+<li>صفر إنترنت: كل حاجة (الصفحة والصور والأوامر) من التليفون نفسه، ومفيش أي مكتبة خارجية.</li>
+<li>إذن تصوير الشاشة لازم يتأكد مرة في كل جلسة (شرط أندرويد ١٤)، وبيفضل شغال طول ما الخدمة شغالة.</li>
+<li>الصورة ٥ لقطات في الثانية — مش فيديو سلس، لكنها كافية للقراءة والتحكم.</li>
+</ul>
+
+<p class="note" style="margin-top:36px">مبني بـJava من غير أي مكتبات خارجية، ١٤٥٨ سطر. السيرفر مكتوب بلغة جافا عادية (من غير اعتماد على أندرويد) عشان يتجرّب على الكمبيوتر — والاختبارات والقياسات كلها في الـREADME جوه الكود المصدري.</p>
+</div></body></html>
